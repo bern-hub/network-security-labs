@@ -1,0 +1,25 @@
+                                                IAM - Identity & Acess Managment
+                                                
+![](2026-12-14-19-20-19.png)
+IAAA :
+
+    ![alt text](image.png)
+    - Identification: se entrar num banco e o caixa lhe pedir a sua identidade e disser "Sou o João", isso significa apenas que se identificou, que acabou de fornecer o seu nome ou, se estiver a trabalhar num sistema, que acabou de fornecer o seu nome de utilizador. É importante compreender que a identificação é diferente da autenticação. A autenticação é quando o utilizador verifica a sua identidade. Mas a identificação pode ser efectuada independentemente da autenticação.
+
+    ![alt text](image-1.png)
+    - Autentication: Assim, depois da identificação, temos a autenticação, que basicamente significa que se prova quem se diz ser. E isso pode ser feito através de vários mecanismos.
+
+        -> Por exemplo, pode fornecer uma palavra-passe secreta, o seu pin secreto, ou pode ser algum tipo de dados biométricos, por exemplo, as suas impressões digitais ou digitalizações da retina.
+
+        -> Não se esqueça de que a autenticação só pode ser efectuada depois de se ter identificado, porque a autenticação é feita em relação a uma identidade, ou seja, a sua identidade reivindicada.
+
+        -> A autenticação é importante porque permite o não repúdio. O que significa é que não pode alegar que não foi você que realizou algumas acções num sistema. Não repúdio significa basicamente que está vinculado ao que faz.
+            --> Assim, por exemplo, se fornecer a sua identidade e a autenticar fornecendo uma palavra-passe e depois realizar determinadas tarefas num sistema, você é responsável por isso. Não pode mais tarde alegar que foi outra pessoa.
+
+    - Authorization: Uma vez autenticado, significa que é um utilizador legítimo e que lhe é permitido o acesso a diferentes partes do sistema. Mas nem todos os utilizadores têm os mesmos privilégios. Alguns utilizadores têm privilégios superiores ou elevados.
+
+        -> Por exemplo, um diretor-geral de uma empresa teria obviamente privilégios elevados em comparação com um empregado normal. Do mesmo modo, um administrador de rede pode ter um acesso mais extenso ou mais alargado a diferentes partes dos sistemas nas bases de dados, por exemplo, em comparação com um utilizador normal.
+
+    - Accountability: Assim, o último passo após a autorização é a responsabilização, que basicamente significa responsabilizar os utilizadores pelas suas acções. Assim, mesmo que seja um utilizador legítimo de um sistema e já tenha uma autorização predefinida, é bom verificar se algum utilizador realizou uma atividade que não lhe era permitida. E isto nem sempre é malicioso. 
+        
+        -> Por vezes, inadvertidamente, são atribuídos aos utilizadores privilégios que não deveriam ter. Assim, por exemplo, isto acontece frequentemente quando se muda de funções numa organização ou quando se adquire mais privilégios ao longo do tempo. Por isso, precisamos de um mecanismo de auditoria para garantir que os privilégios são atribuídos e actualizados de forma adequada.

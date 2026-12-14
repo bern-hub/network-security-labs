@@ -1,0 +1,37 @@
+A sigla CIA é a base da cybersegurança, pois encapsula os core concepts da área
+
+Confidentiality :
+
+    - Garantir que os dados sejam acessiveis apenas por usuarios autorizados
+
+    - Primariamente praticado a partir de tecnicas de encryption
+
+    - Violações comuns :
+
+        -> Packet Sniffing: acontece quando os seus dados estão a ser transmitidos através de uma rede e alguém capta o seu tráfego
+
+        -> Breaking Encryption: A confidencialidade também é violada quando alguém consegue quebrar a encriptação que utiliza para proteger os seus dados
+
+        -> Unintentional human errors: devido a um erro humano não intencional, quando um utilizador expõe inadvertidamente dados
+
+Integrity :
+
+    - Garantir a precisão e completude dos dados
+
+    - Certeza que os dados não foram impropriamente modificados ou omitidos
+
+    - Praticado a partir do uso de "hashes"
+
+    - Violações podem ocorrer atraves de modificações não autorizadas nos dados durante o transito (Man in the middle)
+
+Availability :
+
+    - Garantir que os dados estejam disponiveis quando requisitados por usuarios autorizados
+
+    - Alcançado a partir da implementação redundante - Significa que se instalam várias ligações de comunicação ou, por exemplo, vários servidores Web, de modo a que, mesmo que algumas das ligações de comunicação ou alguns dos servidores Web sejam visados, ainda se disponha de algumas cópias de segurança.
+
+    - Violações incluem :
+
+        -> Danos no hardware
+
+        -> Ataques de Denial of Service(DoS)

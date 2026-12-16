@@ -1,0 +1,75 @@
+                                                            Criptografia
+
+
+<Criptografia_Simetrica_:>
+![alt text](image-2.png)
+
+- Chave Privada
+
+- Mesmo "cipher"(algoritmo) usado para o encryption e o descryption
+
+- Tamanho da chave determina a "força" do encryption, maior é melhor <-----
+
+- Cypher populares de chave-privada :
+
+    -> AES (Advanced Encryption Standard) :
+
+        --> Sistema de encryption bastante popular
+
+        --> Usa chaves de 128,192 e 256-bits
+
+    -> RC5
+
+    -> Twofish
+
+
+<Criptografia_Assimetrica_:>
+![alt text](image-3.png)
+
+- Chave Publica
+
+- Usa uma chave publica para encryption e uma privada para decryption
+
+- Dados encriptados por uma chave publica NÃO PODERÃO ser decodificados com a chave publica, devera ser usado a chave privada
+
+- Se quem manda os dados usar a chave privada para encriptar então não estará usando para assegurar segredo(sigilo), mas sim para <Assinar_Digitalmente> um documento
+![Digital Signature: Hashing](image-5.png)
+
+--> <Hashings_Populares:> 
+
+    --> MD5(Message Digest Algorithm):
+        -> Cria outputs de hashes de 128-bits
+        -> Sofre com colisões
+    --> SHA-2 (Secure Hash Algorithm):
+        -> SHA-1: Fraco, não mais usado
+        -> SHA-2 -> SHA-224, SHA-256, SHA-384, SHA-512 (Largura do output)
+
+- A "mágica" está em operações matematicas especiais
+
+- Cypher populares de criptografia assimetrica :
+
+    -> Diffie Hellman: Usado para exchange
+
+    -> RSA: Usado para o encryption/decryption
+
+    -> ECC: Usado para o encryption/decryption
+
+
+<Porque_utilizar_criptografia_assimetrica_?>
+
+- Chaves privadas não conseguem sempre serem de forma segura passadas/trocadas
+
+- Chaves privadas não são escalaveis:
+
+    -->Chaves simetricas: N chaves requeridas
+    -->Chaves assimetricas: 2 chaves requeridas
+
+![Criptografia Simetrica vs Criptografia Assimetrica](image-4.png)
+
+b120214077c052b6a6024b9512a64aad
+
+-b120214077c052b6a6024b9512a64aad
+
+e78fdb2eca221b2f92c1bf03d111eb42
+
+-f6e7db2eca443b2f92c1bf03d849df76
